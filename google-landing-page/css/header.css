@@ -1,0 +1,35 @@
+.header-container {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-top: 15px;
+    padding-right: 25px;
+}
+
+.header-container-left {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-container-right {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-button {
+    font-size: 16px;
+    color: rgba(31, 31, 31, 0.7);
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+img {
+    border-radius: 100%;
+}

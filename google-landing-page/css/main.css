@@ -1,0 +1,131 @@
+.logo-container{
+    display: flex;
+    height: 25dvh;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container-main {
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.search-container {
+    height: 50dvh;
+}
+
+.search-container-main {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #dfe1e5;
+    border-radius: 30px;
+    padding: 15px 20px;
+}
+
+.search-container-main-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.search-container-main-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.search-mic-icon {
+    width: 25px;
+}
+
+.search-icon {
+    width: 25px;
+}
+
+.search-icon-right {
+    margin-right: 10px;
+    width: 30px;
+}
+
+.search-container-input {
+    margin: 0;
+    font-size: 20px;
+    resize: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    column-count: 1;
+}
+
+.search-container-input:focus {
+    outline: none;
+}
+
+.btn-aimoce {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: rgba(243, 245, 246, 0.5);
+    padding: 8px 12px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.btn-aimoce-icon {
+    color: rgb(31, 31, 31);
+    opacity: 1;
+    width: 25px;
+}
+
+.search-container-btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+button {
+    border: 1px solid white;
+    margin-left: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Google Sans", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    background-color: rgb(248, 249, 250);
+    color: rgb(77, 78, 83);
+}
+
+button:hover{
+    border: 1px solid rgba(31, 31, 31, 0.1);
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.offers-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.offers-container-text {
+    font-family: "Google Sans", Arial, sans-serif;
+    font-weight: 200;
+    font-size: 17px;
+}
+
+.offers-container-text-main {
+    font-family: "Google Sans", Arial, sans-serif;
+}
